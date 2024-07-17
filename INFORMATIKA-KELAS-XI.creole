@@ -5,6 +5,7 @@ pelajaran wajib mulai tahun 2020 dan perlu untuk penyamaan persepsi
 semua guru Informatika, dan agar pembelajaran berkesinambungan mulai 
 dari kelas VII s.d. kelas XII setelah “pemanasan” selama SD dengan berpikir 
 komputasional.
+
 Kurikulum Informatika didefinisikan mulai dari kelas I SD s.d. kelas XII 
 SMA. Kurikulum tersebut memuat capaian pembelajaran yang ditargetkan 
 untuk beberapa Fase sesuai dengan perkembangan siswa, yaitu : Fase A (SD 
@@ -17,11 +18,13 @@ mata pelajaran pilihan. Uraian lengkap tentang pokok bahasan Informatika
 dalam Capaian Pembelajaran dapat dibaca di Buku Guru Informatika kelas 
 X. Jika perlu, guru dapat membacanya kembali sebagai pengingat arah 
 mata pelajaran Informatika ini.
+
  Problem yang harus diselesaikan pada Fase F lebih kompleks, lintas 
 disiplin, dan solusinya  sudah dalam bentuk program. Oleh karenanya, pada 
 fase F dibutuhkan kemampuan untuk menerapkan berpikir komputasional 
 dan pemrograman yang kuat, yang telah dipupuk sejak kelas VII hingga 
 kelas X.
+
  Karena pada Fase F ini mata pelajaran Informatika bersifat pilihan, 
 maka diharapkan bahwa semua konsep dan praktik yang menjadi pokok 
 bahasan mulai kelas VII s.d. kelas X sudah dikuasai secara baik dan tuntas. 
@@ -51,6 +54,7 @@ karenanya, untuk mengatasi kondisi khusus yang disebutkan di atas, guru
 perlu melakukan asesmen diagnostik yang tepat dan meramu pembelajaran 
 yang tidak jauh berbeda dengan tujuan pembelajaran yang diharapkan, 
 dengan mempersiapkan pedagogi pemrograman yang baik dan tepat.
+
  Komputing, dan terutama pemrograman, adalah suatu subjek dengan 
 banyak istilah teknis yang memiliki arti teknis yang tepat (precise). Agar 
 berhasil mempelajarinya, peserta didik harus menguasai terminologi 
